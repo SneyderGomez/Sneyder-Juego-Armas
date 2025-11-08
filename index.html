@@ -1,0 +1,425 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <title>Company of Heroes - Registro</title>
+</head>
+
+<body>
+  <div class="overlay"></div>
+
+  <!-- Botones de navegación superior izquierda -->
+  <div id="nav-buttons">
+    <button id="btn-back">⟵ Atrás</button>
+    <button id="btn-login">Login</button>
+    <button id="btn-armas">Armas</button>
+    <button id="btn-vehiculos">Vehículos</button>
+  </div>
+
+  <div class="login-container" id="login">
+    <img src="Logo1-removebg-preview.png" alt="Logo Company of Heroes" style="display: block; margin: 0 auto 10px; width: 100px;" />
+    <h1>COMPANY<br />OF<br />HEROES</h1>
+    <div class="subtitle">Regístrate para jugar</div>
+    <form id="loginForm">
+      <input type="text" id="usuario" placeholder="Elige tu nombre" required />
+      <input type="password" id="contrasena" placeholder="Elige tu contraseña" required />
+      <input type="email" id="email" placeholder="Introduce tu e-mail" required />
+
+      <div class="error" id="errorLogin">Usuario o contraseña incorrectos</div>
+
+      <p style="font-size: 0.8em; color: #ccc; margin-top: 10px;">
+        Nuestros juegos están sujetos a lo siguiente:<br />
+        <a href="#" style="color: #4da6ff;">Términos y condiciones</a>, 
+        <a href="#" style="color: #4da6ff;">Política de privacidad</a>
+      </p>
+
+      <button type="submit">JUGAR</button>
+
+      <p style="text-align: center; margin: 10px 0 5px;">INICIA SESIÓN CON</p>
+      <div style="text-align: center;">
+        <img src="logofacebook.jpg" alt="Facebook" style="width: 32px; margin: 0 5px;" />
+        <img src="logoGoogle.png" alt="Google" style="width: 32px; margin: 0 5px;" />
+        <img src="logogmail.jpg" alt="Apple" style="width: 32px; margin: 0 5px;" />
+      </div>
+    </form>
+  </div>
+
+  <div class="ContenedorArma" id="armas">
+    <div class="ArmaBox" data-arma="Rifle de Infantería">
+      <h2>Rifle de Infantería</h2>
+      <img src="Rifle-removebg-preview.png" alt="Rifle" class="Arma" />
+      <p>✠ Rifle confiable y preciso, ideal para combates tácticos.</p>
+    </div>
+    <div class="ArmaBox" data-arma="MP40">
+      <h2>MP40</h2>
+      <img src="mp40-removebg-preview.png" alt="MP40" class="Arma" />
+      <p>✠ Ametralladora ligera alemana para combate cercano.</p>
+    </div>
+    <div class="ArmaBox" data-arma="Escopeta">
+      <h2>Escopeta</h2>
+      <img src="Escopeta-removebg-preview.png" alt="Escopeta" class="Arma" />
+      <p>✠ Alto impacto para distancias cortas.</p>
+    </div>
+    <div class="ArmaBox" data-arma="Granada de Mano">
+      <h2>Granada de Mano</h2>
+      <img src="granada_de_mano-removebg-preview.png" alt="Granada" class="Arma" />
+      <p>✠ Explosivo de área para eliminar grupos de enemigos.</p>
+    </div>
+    <div class="ArmaBox" data-arma="Francotirador">
+      <h2>Francotirador</h2>
+      <img src="./new-sniper-rifles-v0-ldrfd6pb6ymf1-removebg-preview.png" alt="Francotirador" class="Arma" />
+      <p>✠ Precisión letal a larga distancia.</p>
+    </div>
+    <div class="ArmaBox" data-arma="Lanzallamas">
+      <h2>Lanzallamas</h2>
+      <img src="./flamethrower006-removebg-preview.png" alt="Lanzallamas" class="Arma" />
+      <p>✠ Ideal para limpiar trincheras y posiciones enemigas.</p>
+    </div>
+    <div class="ArmaBox" data-arma="Ametralladora Pesada">
+      <h2>Ametralladora Pesada</h2>
+      <img src="./mg34_05-removebg-preview.png" alt="Ametralladora Pesada" class="Arma" />
+      <p>✠ Fuego sostenido para defensa y ataque.</p>
+    </div>
+    <div class="ArmaBox" data-arma="Pistola">
+      <h2>Pistola</h2>
+      <img src="./52108576882_678f27224a_b-removebg-preview.png" alt="Pistola" class="Arma" />
+      <p>✠ Ligera y rápida para emergencias.</p>
+    </div>
+  </div>
+
+  <div class="ContenedorVehiculo" id="vehiculos">
+    <div class="VehiculoBox" data-vehiculo="Tanque Ligero">
+      <h2>Tanque Ligero</h2>
+      <img src="./56689040-soviet-light-tank-t-18-isolated-on-white-background-removebg-preview.png" alt="Tanque Ligero" />
+      <p>✠ Rápido y maniobrable, ideal para reconocimiento.</p>
+    </div>
+    <div class="VehiculoBox" data-vehiculo="Tanque Pesado">
+      <h2>Tanque Pesado</h2>
+      <img src="./159794062-legendary-heavy-german-tiger-tank-from-wwii-isolated-on-white-background-3d-render-removebg-preview.png" alt="Tanque Pesado" />
+      <p>✠ Gran blindaje y potencia de fuego.</p>
+    </div>
+    <div class="VehiculoBox" data-vehiculo="Jeep Militar">
+      <h2>Jeep Militar</h2>
+      <img src="./jeep_hd_99553-removebg-preview.png" alt="Jeep Militar" />
+      <p>✠ Vehículo rápido para transporte de tropas.</p>
+    </div>
+    <div class="VehiculoBox" data-vehiculo="Camión de Suministros">
+      <h2>Camión de Suministros</h2>
+      <img src="./f.elconfidencial.com_original_cd2_05c_e2a_cd205ce2a92eeaf42ead3876234d6e63-removebg-preview.png" alt="Camión de Suministros" />
+      <p>✠ Transporte de recursos y municiones.</p>
+    </div>
+    <div class="VehiculoBox" data-vehiculo="Blindado de Transporte">
+      <h2>Blindado de Transporte</h2>
+      <img src="./foto-articulo-fichero_28724_20211110.jpg_640_406_0-removebg-preview.png" alt="Blindado de Transporte" />
+      <p>✠ Protección para tropas en movimiento.</p>
+    </div>
+    <div class="VehiculoBox" data-vehiculo="Motocicleta Militar">
+      <h2>Motocicleta Militar</h2>
+      <img src="./moto.png" alt="Motocicleta Militar" />
+      <p>✠ Movilidad extrema para exploradores.</p>
+    </div>
+    <div class="VehiculoBox" data-vehiculo="Vehiculo Armored">
+      <h2>Vehiculo Armored</h2>
+      <img src="Light_Armored-removebg-preview.png" alt="Vehiculo Armored" />
+      <p>✠ Vehiculo de Curación para Tropas.</p>
+    </div>
+    <div class="VehiculoBox" data-vehiculo="Mini Jeep">
+      <h2>Mini Jeep</h2>
+      <img src="Mini_Jeep-removebg-preview.png" alt="Auto Mini Jeep" />
+      <p>✠ Vehiculo para Transporte.</p>
+    </div>
+  </div>
+
+  <div class="footer">
+    © 2025 BYTRO LABS |
+    <a href="#">Soporte</a>
+    <a href="#">Impronta</a>
+    <a href="#">Política de privacidad</a>
+  </div>
+
+  <script>
+    const form = document.getElementById("loginForm");
+    const armas = document.getElementById("armas");
+    const login = document.getElementById("login");
+    const vehiculos = document.getElementById("vehiculos");
+    const errorMsg = document.getElementById("errorLogin");
+
+    // Navegación manual
+    const btnBack = document.getElementById("btn-back");
+    const btnLogin = document.getElementById("btn-login");
+    const btnArmas = document.getElementById("btn-armas");
+    const btnVehiculos = document.getElementById("btn-vehiculos");
+
+    // Estado de navegación
+    let currentSection = "login"; // login, armas, vehiculos
+
+    function showSection(section) {
+      login.style.display = "none";
+      armas.style.display = "none";
+      armas.classList.remove("active");
+      armas.style.opacity = 1;
+      vehiculos.style.display = "none";
+      vehiculos.classList.remove("active");
+      vehiculos.style.opacity = 1;
+
+      btnLogin.classList.remove("active");
+      btnArmas.classList.remove("active");
+      btnVehiculos.classList.remove("active");
+
+      if (section === "login") {
+        login.style.display = "block";
+        btnLogin.classList.add("active");
+        currentSection = "login";
+      } else if (section === "armas") {
+        armas.style.display = "grid";
+        armas.classList.add("active");
+        btnArmas.classList.add("active");
+        currentSection = "armas";
+      } else if (section === "vehiculos") {
+        vehiculos.style.display = "grid";
+        vehiculos.classList.add("active");
+        btnVehiculos.classList.add("active");
+        currentSection = "vehiculos";
+      }
+    }
+
+    btnLogin.onclick = () => showSection("login");
+    btnArmas.onclick = () => showSection("armas");
+    btnVehiculos.onclick = () => showSection("vehiculos");
+
+    btnBack.onclick = () => {
+      if (currentSection === "vehiculos") {
+        showSection("armas");
+      } else if (currentSection === "armas") {
+        showSection("login");
+      }
+    };
+
+    // Modifica los eventos existentes para actualizar el estado
+    form.addEventListener("submit", function (e) {
+      e.preventDefault();
+      showSection("armas");
+      errorMsg.style.display = "none";
+    });
+
+    document.querySelectorAll(".ArmaBox").forEach((armaBox) => {
+      armaBox.addEventListener("click", function () {
+        armas.classList.remove("active");
+        armas.style.opacity = 0;
+        setTimeout(() => {
+          armas.style.display = "none";
+          showSection("vehiculos");
+        }, 600);
+      });
+    });
+
+    document.querySelectorAll(".VehiculoBox").forEach((vehiculoBox) => {
+      vehiculoBox.addEventListener("click", function () {
+        vehiculos.classList.remove("active");
+        vehiculos.style.opacity = 0;
+        setTimeout(() => {
+          vehiculos.style.display = "none";
+          alert("¡Has seleccionado tu vehículo! (Aquí puedes continuar con el juego)");
+        }, 600);
+      });
+    });
+
+    // Inicialmente solo login visible
+    showSection("login");
+  </script>
+</body>
+</html>
+<style>
+    body {
+      margin: 0;
+      padding: 0;
+      font-family: 'Roboto', Arial, sans-serif;
+      background: url('ImagenPrincipal.jpg') no-repeat center center fixed;
+      background-size: cover;
+      position: relative;
+      min-height: 100vh;
+    }
+
+    .overlay {
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      background: rgba(0, 0, 0, 0.4);
+      z-index: 1;
+    }
+
+    .login-container {
+      position: absolute;
+      top: 50%;
+      left: 50%;
+      transform: translate(-50%, -50%);
+      background: rgba(30, 30, 30, 0.95);
+      padding: 40px 30px;
+      border-radius: 10px;
+      box-shadow: 0 0 30px #000;
+      width: 350px;
+      z-index: 2;
+      color: #fff;
+    }
+
+    .login-container h1 {
+      text-align: center;
+      font-size: 2em;
+      margin-bottom: 10px;
+      letter-spacing: 2px;
+      line-height: 1.3;
+    }
+
+    .login-container .subtitle {
+      text-align: center;
+      font-size: 1.2em;
+      margin-bottom: 25px;
+      font-weight: bold;
+    }
+
+    .login-container input {
+      width: 100%;
+      padding: 12px;
+      margin: 10px 0;
+      border: none;
+      border-radius: 5px;
+      background: #222;
+      color: #fff;
+      font-size: 1em;
+    }
+
+    .login-container button {
+      width: 100%;
+      padding: 14px;
+      background: #c00;
+      color: #fff;
+      border: none;
+      border-radius: 5px;
+      font-size: 1.1em;
+      font-weight: bold;
+      cursor: pointer;
+      margin-top: 10px;
+      margin-bottom: 15px;
+    }
+
+    .error {
+      color: #ff4444;
+      font-size: 0.95em;
+      display: none;
+      margin-top: 5px;
+    }
+
+    .footer {
+      position: fixed;
+      bottom: 0;
+      left: 0;
+      width: 100%;
+      background: rgba(30, 30, 30, 0.95);
+      color: #bbb;
+      font-size: 0.95em;
+      text-align: center;
+      padding: 10px 0 5px 0;
+      z-index: 2;
+    }
+
+    .ContenedorArma, .ContenedorVehiculo {
+      display: none;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 20px;
+      padding: 20px;
+      max-width: 1200px;
+      margin: 100px auto;
+      z-index: 3;
+      position: relative;
+      transition: opacity 0.6s;
+      opacity: 0;
+    }
+
+    .ContenedorArma.active, .ContenedorVehiculo.active {
+      display: grid;
+      opacity: 1;
+      animation: fadeIn 0.7s;
+    }
+
+    @keyframes fadeIn {
+      from { opacity: 0; }
+      to { opacity: 1; }
+    }
+
+    .ArmaBox, .VehiculoBox {
+      background: rgba(49, 49, 49, 0.95);
+      box-shadow: 0 0 30px #000;
+      padding: 10px;
+      color: #ddd;
+      font-family: 'Roboto', Arial, sans-serif;
+      text-align: center;
+      border-radius: 10px;
+      cursor: pointer;
+      transition: transform 0.2s, box-shadow 0.2s;
+    }
+
+    .ArmaBox:hover, .VehiculoBox:hover {
+      transform: scale(1.05);
+      box-shadow: 0 0 40px #222;
+      background: rgba(80, 80, 80, 0.98);
+    }
+
+    .ArmaBox img, .VehiculoBox img {
+      width: 100%;
+      height: 120px;
+      object-fit: contain;
+      transition: transform 0.3s;
+    }
+
+    .arma-animada {
+      animation: armaZoom 0.6s ease-in-out;
+    }
+
+    @keyframes armaZoom {
+      0% {
+        transform: scale(1);
+        opacity: 1;
+      }
+      50% {
+        transform: scale(1.2);
+        opacity: 0.6;
+      }
+      100% {
+        transform: scale(1);
+        opacity: 1;
+      }
+    }
+
+    .seleccion-info {
+      text-align: center;
+      color: #fff;
+      font-size: 1.2em;
+      margin-top: 30px;
+      margin-bottom: 10px;
+    }
+
+    /* Botones navegación superior izquierda */
+    #nav-buttons {
+      position: fixed;
+      top: 20px;
+      left: 20px;
+      z-index: 10;
+      display: flex;
+      gap: 10px;
+    }
+    #nav-buttons button {
+      padding: 8px 14px;
+      border-radius: 6px;
+      border: none;
+      background: #333;
+      color: #fff;
+      cursor: pointer;
+      font-weight: bold;
+      transition: background 0.2s;
+    }
+    #nav-buttons button.active, #nav-buttons button:hover {
+      background: #c00;
+    }
+  </style>
